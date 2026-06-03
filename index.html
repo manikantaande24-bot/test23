@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ram & Sita Wedding</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&display=swap" rel="stylesheet">
+<style>
+body {
+  margin: 0;
+  font-family: 'Cormorant Garamond', serif;
+  background: #FFF5E1;
+  color: #5a3e1b;
+}
+
+h1, h2, h3 {
+  font-family: 'Cormorant Garamond', serif;
+  letter-spacing: 1px;
+}
+
+.muhurtham-content h2,
+.muhurtham-content p {
+  margin: 0;
+  padding: 0;
+}
+
+p, span {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.hero-text h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 3.5rem;
+  letter-spacing: 2px;
+  color: #8B0000;
+}
+
+.hero-text p {
+  font-family: 'Cormorant Garamond', serif;
+}
+
+/* COMMON */
+section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+
+
+h1, h2 {
+  color: #8B0000;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: url("assests/desktopbackground1.png") no-repeat center center;
+  background-size: cover;
+
+  position: relative;
+}
+
+/* 📱 Mobile Background */
+@media (max-width: 768px) {
+  .hero {
+    background: url("assests/mobilebackground1.png") no-repeat center center;
+    background-size: cover;
+  }
+}
+
+.hero::before {
+  display: none;
+}
+
+
+.hero img {
+  width: 120px;
+  margin-bottom: 20px;
+}
+
+/* DATE SECTION */
+.date-box {
+  background: #fff;
+  padding: 30px;
+  border: 2px solid gold;
+  border-radius: 15px;
+  max-width: 400px;
+  margin: auto;
+}
+
+
+
+.countdown {
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+/* EVENTS */
+.events {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #D4AF37;
+}
+
+/* VENUE */
+.venue {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+}
+
+.venue img {
+  width: 300px;
+  border-radius: 10px;
+}
+
+.venue-text {
+  max-width: 400px;
+  margin-left: 20px;
+}
+
+/* GALLERY */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+}
+
+.gallery img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* FOOTER */
+footer {
+  background: #8B0000;
+  color: white;
+  padding: 20px;
+}
+
+.hero {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.hero-text h1 {
+  font-size: 2.1rem;
+}
+
+.hero-text p {
+  font-size: 1rem;
+}
+
+.hero {
+  position: relative;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 245, 225, 0.6); /* soft overlay */
+}
+
+.hero {
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+
+  background: url("assests/desktopbackground1.png") no-repeat center center;
+  background-size: cover;
+}
+
+/* Mobile background */
+@media (max-width: 768px) {
+  .hero {
+    background: url("assests/mobilebackground1.png") no-repeat center center;
+    background-size: cover;
+  }
+}
+
+/* COMMON LAYER STYLE */
+.layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;   /* 🔥 CHANGE HERE */
+  pointer-events: none;
+  
+}
+/* Individual layers */
+.layer1 {
+  bottom: 0;
+  z-index: 1;
+}
+
+.layer2 {
+  bottom: 0;
+  z-index: 2;
+}
+
+.layer3 {
+  bottom: 0;
+  z-index: 3;
+}
+
+/* TEXT ABOVE ALL */
+.hero-text {
+  position: absolute;
+  top: 62%;
+  width: 100%;
+  text-align: center;
+  z-index: 5;
+}
+
+
+.layer {
+  position: absolute;
+  inset: 0;
+  background-size: cover;      /* 🔥 SAME as background */
+  background-position: center; /* 🔥 SAME as background */
+  background-repeat: no-repeat;
+}
+
+/* assign images */
+.layer1 {
+  background-image: url("assests/bananaleaves.png");
+  z-index: 1;
+}
+
+.layer2 {
+  background-image: url("assests/nameflowers1.png");
+  z-index: 2;
+}
+
+.layer3 {
+  background-image: url("assests/godimage1.png");
+  z-index: 3;
+}
+
+.layer4 {
+  background-image: url("assests/nameflowers1.png");
+  z-index: 4;
+}
+
+/* INITIAL STATE */
+.layer {
+  transform: translateY(80px) scale(1.05);
+  opacity: 0;
+  transition: transform 1.8s ease-out, opacity 1.5s ease-out;
+}
+
+/* ACTIVE STATE */
+.hero.loaded .layer {
+  transform: translateY(0) scale(1);
+  opacity: 1;
+}
+
+/* TEXT ANIMATION */
+.hero-text {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 1.5s ease-out;
+}
+
+.hero.loaded .hero-text {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.layer {
+  will-change: transform;
+}
+
+
+.muhurtham {
+  padding: 0;  /* ✅ remove side padding */
+
+  background-size: cover;
+
+  height: 100vh;
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.muhurtham {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;   /* 🔥 move content to top */
+}
+
+
+
+/* COMMON LAYER */
+.m-layer {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  pointer-events: none;
+}
+
+/* Individual layers */
+.m-layer1 {
+  background-image: url("assests/background2.png");
+  z-index: 1;
+}
+
+.m-layer2 {
+  background-image: url("assests/godimage2.png");
+  z-index: 2;
+}
+
+.m-layer3 {
+  background-image: url("assests/bananaleaves.png");
+  z-index: 3;
+}
+
+/* Content above all */
+.muhurtham-content {
+  position: relative;
+  z-index: 5;
+  text-align: center;
+  padding: 120px;
+  margin-top: 120px;
+    gap: 6px; 
+}
+
+
+.muhurtham h2 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+
+/* 🌟 PREMIUM MUHURTHAM TEXT */
+
+.muhurtham-content {
+  margin-top: 120px;
+  padding: 0px;
+  text-align: center;
+}
+
+/* Title */
+.m-title {
+  font-size: 3rem;
+  color: #8B0000;
+  letter-spacing: 2px;
+  margin-bottom: 0px;
+  text-transform: uppercase;
+}
+
+/* Sub text */
+.m-sub {
+  font-size: 1.2rem;
+  color: #a67c52;
+  margin-bottom: 0px;
+  font-style: italic;
+}
+
+/* Date */
+.m-date {
+  font-size: 1.8rem;
+  color: #5a3e1b;
+  margin-bottom: 0px;
+}
+
+/* Time highlight */
+.muhurtham .time {
+  font-size: 2.5rem;
+  color: #4b4004;
+  font-weight: bold;
+
+}
+
+/* Divider line */
+.m-divider {
+  width: 80px;
+  height: 2px;
+  background: linear-gradient(to right, transparent, gold, transparent);
+  margin: 0px auto;
+}
+
+/* Bottom note */
+.m-note {
+  font-size: 1.1rem;
+  color: #6b4c2a;
+  margin-top: 10px;
+}
+
+/* Animation */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* INITIAL STATE */
+.reveal {
+  opacity: 0;
+  transform: translateY(60px);
+  transition: all 1s ease;
+}
+
+/* WHEN VISIBLE */
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* VENUE FULL SCREEN */
+.venue-section {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+
+  padding: 0; /* 🔥 important */
+}
+
+/* COMMON LAYER */
+/* MATCH MUHURTHAM EXACTLY */
+.v-layer {
+
+  inset: 0;
+
+  background-position: center center; /* 🔥 force exact center */
+  background-repeat: no-repeat;
+
+}
+
+/* MAIN BACKGROUND (Temple Image) */
+.v-layer1 {
+  position: absolute;
+  inset: 0;
+
+  background: url("assests/background3.png") no-repeat center/cover;
+  z-index: 1;
+}
+
+/* OPTIONAL DECOR */
+.v-layer2 {
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 40%;
+
+  background: url("assests/bananaleaves.png") no-repeat bottom center;
+  background-size: contain;
+
+  z-index: 2;
+}
+
+/* TEMPLE IMAGE LAYER (like hero god image) */
+.v-layer3 {
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 50%;
+
+  background: url("assests/templeimg.png") no-repeat center top;
+  background-size: contain;
+
+  z-index: 3;
+}
+
+
+/* CONTENT */
+.venue-content {
+  position: absolute;
+  bottom: 140px;   /* ✅ push text to bottom */
+  width: 100%;
+  z-index: 5;
+  text-align: center;
+  color: #5a3e1b;
+}
+/* TITLE STYLE */
+.venue-content h2 {
+  font-size: 3rem;
+  color: #8B0000;
+}
+
+@media (max-width: 768px) {
+  .v-layer1 {
+    background-position: 42% center; /* 🔥 MAGIC FIX */
+  }
+}
+.temple-img {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  z-index: 2;
+}
+
+.temple-img img {
+  width: 480px;   /* 🔥 control size here */
+  height: auto;   /* ✅ keeps 9:16 ratio PERFECT */
+}
+
+.banana-img {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  z-index: 3;
+}
+
+.banana-img img {
+  width: 100%;
+  max-width: 500px;
+}
+
+.temple-img,
+.banana-img {
+  will-change: transform;
+}
+
+.temple-img,
+.banana-img,
+.venue-content {
+  will-change: transform;
+transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+</style>
+
+</head>
+
+<body>
+
+<section class="hero">
+
+  <!-- SAME AS BACKGROUND -->
+  <div class="layer layer1"></div>
+  <div class="layer layer2"></div>
+<div class="layer layer3"></div>
+  <!-- TEXT -->
+  <div class="hero-text">
+    <h1>Ram & Sita</h1>
+    <p>We invite you to celebrate our wedding</p>
+  </div>
+
+</section>
+
+<!-- DATE & TIME -->
+
+<section class="muhurtham">
+
+  <!-- Layers -->
+  <div class="m-layer m-layer1"></div> <!-- background2 -->
+  <div class="m-layer m-layer2"></div> <!-- banana leaves -->
+  <div class="m-layer m-layer3"></div> <!-- god image -->
+
+<!-- MUHURTHAM CONTENT -->
+<div class="muhurtham-content reveal">
+  <h2 class="m-title">Muhurtham</h2>
+
+  <p class="m-sub">With divine blessings</p>
+
+  <p class="m-date">15 August 2026</p>
+
+  <p class="time">6:45 AM</p>
+
+  <div class="m-divider"></div>
+
+  <p class="m-note">We request your gracious presence to bless the couple</p>
+</div>
+
+</section>
+
+<!-- EVENTS -->
+
+<!-- EVENTS -->
+<section>
+  <h2 class="reveal">Wedding Events</h2>
+  <div class="events reveal">
+    <div class="card">Haldi Ceremony</div>
+    <div class="card">Mehendi Ceremony</div>
+    <div class="card">Muhurtham</div>
+    <div class="card">Reception</div>
+  </div>
+</section>
+
+<!-- VENUE -->
+
+<section class="venue-section">
+
+  <div class="v-layer v-layer1"></div>
+<div class="banana-img">
+  <img src="assests/bananaleaves.png">
+</div>
+
+  <!-- ✅ NEW TEMPLE LAYER -->
+<div class="temple-img">
+  <img src="assests/templeimg.png" alt="Temple">
+</div>
+
+  <div class="venue-content reveal">
+    <h2>Venue</h2>
+    <p>Sri Venkateswara Temple</p>
+    <p>Andhra Pradesh, India</p>
+  </div>
+
+</section>
+
+
+<!-- GALLERY -->
+
+<!-- GALLERY -->
+<section>
+  <h2 class="reveal">Gallery</h2>
+  <div class="gallery reveal">
+    <img src="https://picsum.photos/200/300?1">
+    <img src="https://picsum.photos/200/300?2">
+    <img src="https://picsum.photos/200/300?3">
+    <img src="https://picsum.photos/200/300?4">
+  </div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+  <p>Thank you for your blessings 🙏</p>
+  <p>Contact: 9876543210</p>
+</footer>
+
+<!-- COUNTDOWN SCRIPT -->
+
+<script>
+const weddingDate = new Date("Aug 15, 2026 06:45:00").getTime();
+
+const timer = setInterval(function () {
+  const now = new Date().getTime();
+  const distance = weddingDate - now;
+
+  const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+  const hours = Math.floor((distance / (1000 * 60 * 60)) % 24);
+  const minutes = Math.floor((distance / (1000 * 60)) % 60);
+
+  document.getElementById("countdown").innerHTML =
+    days + " Days " + hours + " Hours " + minutes + " Minutes";
+
+  if (distance < 0) {
+    clearInterval(timer);
+    document.getElementById("countdown").innerHTML = "Wedding Started!";
+  }
+}, 1000);
+
+window.addEventListener("load", () => {
+  document.querySelector(".hero").classList.add("loaded");
+
+  // ✅ delay parallax so hero animation can finish
+  setTimeout(() => {
+    smoothParallax();
+  }, 800);
+});
+
+let scrollY = 0;
+
+window.addEventListener("scroll", () => {
+  scrollY = window.scrollY;
+});
+
+function smoothParallax() {
+
+  // HERO
+  document.querySelector(".layer1").style.transform =
+    `translateY(${scrollY * 0.2}px)`;
+
+  document.querySelector(".layer2").style.transform =
+    `translateY(${scrollY * 0.4}px)`;
+
+  document.querySelector(".layer3").style.transform =
+    `translateY(${scrollY * 0.6}px)`;
+
+  document.querySelector(".hero-text").style.transform =
+    `translateY(${scrollY * 0.3}px)`;
+
+
+  // MUHURTHAM (🔥 smoother now)
+ const muhurtham = document.querySelector(".muhurtham");
+const mTop = muhurtham.offsetTop;
+const mDistance = scrollY - mTop;
+
+if (mDistance > -500 && mDistance < window.innerHeight + 500) {
+
+  document.querySelector(".m-layer2").style.transform =
+    `translateY(${mDistance * 0.15}px)`;
+
+  document.querySelector(".m-layer3").style.transform =
+    `translateY(${mDistance * 0.25}px)`;
+}
+
+
+  // VENUE
+  const venue = document.querySelector(".venue-section");
+  const venueTop = venue.offsetTop;
+  const distance = scrollY - venueTop;
+
+  if (distance > -500 && distance < window.innerHeight + 500) {
+
+    document.querySelector(".banana-img").style.transform =
+      `translateY(${distance * -0.1}px)`;
+
+    document.querySelector(".temple-img").style.transform =
+      `translateY(${distance * 0.2}px)`;
+
+    document.querySelector(".venue-content").style.transform =
+      `translateY(${distance * 0.12}px)`;
+  }
+
+  requestAnimationFrame(smoothParallax);
+}
+
+
+
+
+
+const reveals = document.querySelectorAll(".reveal");
+
+function revealOnScroll() {
+  const windowHeight = window.innerHeight;
+
+  reveals.forEach(el => {
+    const elementTop = el.getBoundingClientRect().top;
+
+    if (elementTop < windowHeight - 100) {
+      el.classList.add("active");
+    }
+  });
+}
+
+window.addEventListener("scroll", revealOnScroll);
+
+</script>
+
+</body>
+</html>
